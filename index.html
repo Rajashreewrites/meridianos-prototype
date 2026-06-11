@@ -1,0 +1,698 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script>window.__V0_SANDBOX_ID__="sb-30jrrmjcitpz";window.__V0_CHAT_ID__="gQBCykqqHwG";window.__V0_SOURCE_MAP_FRAME_ROOT__="file:///vercel/share/v0-project/.next/dev/static";;(function ul(e){let t=Symbol.for("__next_dev_bridge_runtime_observer__"),r=window[t],n=e||{},i=n.messageType||"next-dev-bridge:runtime",a=n.readyMessageType||"next-dev-bridge:runtime-ready",s=n.resetMessageType||"next-dev-bridge:runtime-reset",o=n.targetOrigin||"*",u=!1!==n.isAppDirectory,l="string"==typeof n.sourceMapEndpoint&&n.sourceMapEndpoint?n.sourceMapEndpoint:"",c="string"==typeof n.sourceMapFrameRoot&&n.sourceMapFrameRoot?n.sourceMapFrameRoot.replace(/\/+$/,""):"";if(r)return void f(a,{existing:!0,href:window.location.href,windowId:r.windowId});let d=1,p=`${Date.now()}-${Math.random().toString(36).slice(2)}`,h={errors:[]};function f(e,t){window.parent!==window&&window.parent.postMessage({type:e,...t},o)}async function m(e){let t={...e,id:d++,severity:"recoverable",at:new Date().toISOString()};h.errors=[...h.errors,t],f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}),l&&w(t).then(e=>{h.errors.some(e=>e.id===t.id)&&(t.mapped=e,h.errors=h.errors.map(e=>e.id===t.id?t:e),f(i,{event:{type:"runtime:error",error:t,errors:h.errors},state:h,href:window.location.href,windowId:p}))}).catch(()=>{})}function g(){0!==h.errors.length&&(h.errors=[],f(i,{event:{type:"runtime:cleared",errors:[]},state:h,href:window.location.href,windowId:p}))}function v(e){var t,r,n,i,a;let s,o,u,l;m((s=_((t=e).error,t.message||"Uncaught error"),o=t.filename||void 0,u=U(t.lineno),l=U(t.colno),{source:"error",name:s.name,message:s.message,stack:s.stack||(r=s.message,n=o,i=u,a=l,n&&i&&a?`${r}
+    at <anonymous> (${n}:${i}:${a})`:""),filename:o,line:u,column:l}))}function y(e){let t;m({source:"unhandledrejection",name:(t=_(e.reason,"Unhandled promise rejection")).name,message:t.message,stack:t.stack})}function b(e){let t=e.data;t&&"object"==typeof t&&t.type===s&&g()}function _(e,t){return e instanceof Error?{name:e.name||"Error",message:e.message||t,stack:e.stack||""}:e&&"object"==typeof e?{name:"string"==typeof e.name?e.name:"Error",message:"string"==typeof e.message?e.message:function(e){try{return JSON.stringify(e)}catch{return""}}(e)||t,stack:"string"==typeof e.stack?e.stack:""}:{name:"Error",message:"string"==typeof e?e:null==e?t:String(e),stack:""}}async function w(e){var t,r;let n=(t=String(e.stack).split("\n").map(j).filter(Boolean),r=e.filename,t.map(e=>({...e,file:function(e,t){var r,n;if("string"!=typeof e||0===e.length)return;let i=A(e);if(i)return O(i);if(r=e,/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(r))return e;if(t&&N(t)===N(e)){let e=A(t);return e?O(e):t}let a=e.startsWith("_next/")?`/${e}`:e;return a.startsWith("/_next/")?O(a):!(n=a).includes("/")&&n.endsWith(".js")&&(n.startsWith("_")||n.includes("._.")||n.startsWith("node_modules_")||n.startsWith("turbopack-"))?O(`/_next/static/chunks/${a}`):e}(e.file,r)})));return{message:e.message,stack:e.stack,frames:n,mappedFrames:n.length>0?await x(n):[]}}async function x(e){let t=function(e){let t=[],r=new Set;for(let n of(k(t,r,e),[R,I,P])){let i=function(e,t){let r=!1,n=e.map(e=>{if("string"!=typeof e.file)return e;let n=t(e.file);return n&&n!==e.file?(r=!0,{...e,file:n}):e});return r?n:null}(e,n);i&&k(t,r,i)}return t}(e),r=null;for(let n of t){let t=await E(n);if(function(e){for(let n of e){var t,r;let e=D(t=n)&&"fulfilled"===t.status&&D(t.value)&&D(t.value.originalStackFrame)?t.value.originalStackFrame:null;if(!e||!0===e.ignored)continue;let i="string"!=typeof(r=e.file)?"":r.trim();if(!(!i||function(e){let t=C(e);return/\/(?:_next\/static|\.next\/dev\/static)\/chunks\//.test(t)||t.includes("/next/dist/compiled/")}(i)))return!0}return!1}(t.mappedFrames))return S(e,t.mappedFrames);if(r=t.mappedFrames,!t.shouldTryNextVariant)break}return r??$(e,"No stack frames to map.")}async function E(e){try{let t=function(e){try{return new URL(e,window.location.href).origin!==window.location.origin}catch{return!1}}(l),r={body:JSON.stringify({frames:e,isServer:!1,isEdgeServer:!1,isAppDirectory:u,sourceOrigin:window.location.origin}),cache:"no-store",credentials:t?"omit":"same-origin",method:"POST",mode:t?"cors":"same-origin"};t||(r.headers={"content-type":"application/json"});let n=await fetch(l,{...r});if(!n.ok||204===n.status){let t=await n.text().catch(()=>"");return{mappedFrames:$(e,t||"No original stack frame response from Next dev server."),shouldTryNextVariant:!1}}let i=await n.json();if(!Array.isArray(i))return{mappedFrames:$(e,"Invalid original stack frame response from Next dev server."),shouldTryNextVariant:!1};return{mappedFrames:S(e,i),shouldTryNextVariant:!0}}catch(t){return{mappedFrames:$(e,t instanceof Error?t.message:String(t)),shouldTryNextVariant:!1}}}function S(e,t){return e.map((e,r)=>t[r]||{status:"rejected",reason:"No original stack frame response for frame."})}function $(e,t){return e.map(()=>({status:"rejected",reason:t}))}function k(e,t,r){let n=JSON.stringify(r.map(e=>e.file));t.has(n)||(t.add(n),e.push(r))}function O(e){return c?`${c}/${e.replace(/^\/_next\/static\/?/,"")}`:e}function R(e){let t=T(e);return t?`.next/dev/static/${t.replace(/^\/_next\/static\/?/,"")}`:null}function I(e){let t=T(e);return t?t.replace(/^\/+/,""):null}function P(e){let t=T(e);if(!t)return null;try{return new URL(t,window.location.origin).href}catch{return null}}function T(e){var t,r;let n,i=C(e);if(i.startsWith("/_next/static/"))return i;let a=(r="/.next/dev/static/",-1===(n=(t=i).indexOf(r))?"":t.slice(n+r.length));return a?`/_next/static/${a}`:""}function A(e){if(e.startsWith("/_next/"))return e;if(e.startsWith("_next/"))return`/${e}`;try{let t=new URL(e);return t.pathname.startsWith("/_next/")?t.pathname:""}catch{return""}}function C(e){try{return new URL(e).pathname}catch{}return e.startsWith("/")?e:`/${e}`}function N(e){return e.split("?")[0].split(/[\\/]/).pop()||e}function D(e){return"object"==typeof e&&null!==e}function j(e){let t=e.trim();if(!t.startsWith("at "))return null;let r=t.slice(3),n="<anonymous>",i=r,a=r.indexOf("("),s=r.endsWith(")")?r.length-1:-1;-1!==a&&-1!==s&&s>a&&(n=r.slice(0,a).trim()||"<anonymous>",i=r.slice(a+1,s));let o=/^(.*):(\d+):(\d+)$/.exec(i);return o?{file:o[1],methodName:n,arguments:[],line1:Number(o[2]),column1:Number(o[3])}:null}function U(e){return"number"==typeof e&&Number.isFinite(e)&&e>0?e:void 0}window.addEventListener("error",v),window.addEventListener("unhandledrejection",y),window.addEventListener("message",b),window[t]={windowId:p,getSnapshot:()=>({errors:h.errors.slice()}),reset:g,stop:function(){window.removeEventListener("error",v),window.removeEventListener("unhandledrejection",y),window.removeEventListener("message",b),delete window[t]}},f(a,{existing:!1,href:window.location.href,windowId:p})})({"messageType":"next-dev-bridge:event","sourceMapEndpoint":"/_v0/next-dev-bridge-stack-frames","sourceMapFrameRoot":"file:///vercel/share/v0-project/.next/dev/static"});</script><script async src="/v0-runtime-dist.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeridianOS — Smart City Ecosystem</title>
+  <meta name="description" content="MeridianOS Smart City Ecosystem — Citizen App & City Command Center prototype" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eef6ff', 100: '#d9eaff', 200: '#bcd9ff', 300: '#8ec0ff',
+              400: '#599cff', 500: '#3b7dff', 600: '#225ef5', 700: '#1a49e0',
+              800: '#1c3db5', 900: '#1d388f', 950: '#16245a',
+            },
+            ink: {
+              900: '#0a0e16', 850: '#0e131d', 800: '#131a26', 700: '#1b2433',
+              600: '#273245', 500: '#3a475e',
+            },
+          },
+          keyframes: {
+            'fade-up': { '0%': { opacity: 0, transform: 'translateY(8px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } },
+            'pulse-ring': { '0%': { transform: 'scale(.8)', opacity: .7 }, '100%': { transform: 'scale(2.2)', opacity: 0 } },
+            'sweep': { '0%': { transform: 'rotate(0deg)' }, '100%': { transform: 'rotate(360deg)' } },
+            'blink': { '0%,100%': { opacity: 1 }, '50%': { opacity: .25 } },
+          },
+          animation: {
+            'fade-up': 'fade-up .4s ease both',
+            'pulse-ring': 'pulse-ring 2.4s ease-out infinite',
+            'sweep': 'sweep 6s linear infinite',
+            'blink': 'blink 1.4s ease-in-out infinite',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { -webkit-font-smoothing: antialiased; }
+    .scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+    .scroll-thin::-webkit-scrollbar-thumb { background: rgba(120,140,170,.35); border-radius: 99px; }
+    .scroll-thin::-webkit-scrollbar-track { background: transparent; }
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(59,125,255,.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(59,125,255,.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .view-enter { animation: fade-up .45s ease both; }
+  </style>
+</head>
+<body class="bg-slate-100 font-sans text-slate-900 antialiased">
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-3">
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white shadow-lg shadow-brand-600/30">
+          <i data-lucide="hexagon" class="h-5 w-5"></i>
+        </div>
+        <div class="leading-tight">
+          <p class="text-sm font-bold tracking-tight">MeridianOS</p>
+          <p class="text-[11px] font-medium text-slate-400">Smart City Ecosystem</p>
+        </div>
+      </div>
+
+      <!-- Role Toggle -->
+      <div class="flex items-center gap-3">
+        <div class="hidden items-center gap-2 rounded-full bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-500 sm:flex">
+          <span class="relative flex h-2 w-2"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span></span>
+          System Online
+        </div>
+        <div class="flex items-center gap-3 rounded-full border border-slate-200 bg-white px-3 py-1.5 shadow-sm">
+          <span id="labelCitizen" class="text-xs font-semibold text-brand-600 transition">Citizen</span>
+          <button id="roleToggle" role="switch" aria-checked="false" aria-label="Switch Role View"
+            class="relative h-6 w-11 rounded-full bg-brand-500 transition-colors duration-300">
+            <span id="toggleKnob" class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow-md transition-transform duration-300 will-change-transform"></span>
+          </button>
+          <span id="labelCommand" class="text-xs font-semibold text-slate-400 transition">Command</span>
+        </div>
+      </div>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 pb-2 sm:px-6">
+      <p class="text-[11px] font-medium uppercase tracking-widest text-slate-400">Switch Role View — toggle between the resident experience and the operations center</p>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+
+    <!-- ===================== CITIZEN VIEW ===================== -->
+    <section id="citizenView" class="view-enter">
+      <div class="mb-8 text-center">
+        <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700"><i data-lucide="smartphone" class="h-3.5 w-3.5"></i> Citizen Mobile App View</span>
+        <h1 class="mt-3 text-2xl font-extrabold tracking-tight sm:text-3xl">Your City, In Your Pocket</h1>
+        <p class="mx-auto mt-1 max-w-md text-sm text-slate-500">Stay informed, get AI help, and report issues — tracked in real time.</p>
+      </div>
+
+      <!-- Phone Mockup -->
+      <div class="flex justify-center">
+        <div class="relative w-[380px] max-w-full rounded-[2.75rem] border-[10px] border-slate-900 bg-slate-900 shadow-2xl shadow-slate-400/40">
+          <!-- notch -->
+          <div class="absolute left-1/2 top-0 z-20 h-6 w-36 -translate-x-1/2 rounded-b-2xl bg-slate-900"></div>
+          <!-- screen -->
+          <div id="phoneScreen" class="scroll-thin relative h-[760px] overflow-y-auto rounded-[2.1rem] bg-slate-50 transition-colors duration-300 dark:bg-slate-950">
+            <!-- status bar -->
+            <div class="sticky top-0 z-10 flex items-center justify-between bg-slate-50/90 px-6 pb-2 pt-3 text-[11px] font-semibold text-slate-700 backdrop-blur transition-colors dark:bg-slate-950/90 dark:text-slate-200">
+              <span id="phoneClock">9:41</span>
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="signal" class="h-3.5 w-3.5"></i>
+                <i data-lucide="wifi" class="h-3.5 w-3.5"></i>
+                <i data-lucide="battery-full" class="h-4 w-4"></i>
+              </div>
+            </div>
+
+            <div class="px-5 pb-28 pt-2">
+              <!-- greeting -->
+              <div class="flex items-center justify-between">
+                <div>
+                  <p id="phoneGreeting" class="text-xs font-medium text-slate-400 dark:text-slate-500">Good morning, Riley</p>
+                  <p class="text-lg font-bold tracking-tight dark:text-white">Meridian District</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button id="themeToggle" aria-label="Toggle dark mode" class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-amber-300 dark:hover:bg-slate-700">
+                    <i data-lucide="moon" class="h-4 w-4"></i>
+                  </button>
+                  <div class="flex h-10 w-10 items-center justify-center rounded-full bg-brand-100 font-bold text-brand-700 dark:bg-brand-500/20 dark:text-brand-300">R</div>
+                </div>
+              </div>
+
+              <!-- civic alerts -->
+              <div class="mt-5">
+                <div class="mb-2 flex items-center justify-between">
+                  <h2 class="text-sm font-bold dark:text-white">Local Civic Alerts</h2>
+                  <span class="text-[11px] font-semibold text-brand-600 dark:text-brand-400">View all</span>
+                </div>
+                <div class="space-y-2.5">
+                  <div class="flex items-start gap-3 rounded-2xl border border-rose-100 bg-rose-50 p-3 dark:border-rose-500/20 dark:bg-rose-500/10">
+                    <div class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-rose-500 text-white"><i data-lucide="alert-triangle" class="h-4 w-4"></i></div>
+                    <div class="min-w-0">
+                      <p class="text-[13px] font-semibold text-rose-900 dark:text-rose-200">Water main break — 4th & Oak</p>
+                      <p class="text-[11px] text-rose-700/80 dark:text-rose-300/70">Crews dispatched · avoid the area until 2 PM</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 rounded-2xl border border-amber-100 bg-amber-50 p-3 dark:border-amber-500/20 dark:bg-amber-500/10">
+                    <div class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-amber-500 text-white"><i data-lucide="construction" class="h-4 w-4"></i></div>
+                    <div class="min-w-0">
+                      <p class="text-[13px] font-semibold text-amber-900 dark:text-amber-200">Road work on Meridian Ave</p>
+                      <p class="text-[11px] text-amber-700/80 dark:text-amber-300/70">Lane closures · expect 10 min delays</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 rounded-2xl border border-emerald-100 bg-emerald-50 p-3 dark:border-emerald-500/20 dark:bg-emerald-500/10">
+                    <div class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-emerald-500 text-white"><i data-lucide="leaf" class="h-4 w-4"></i></div>
+                    <div class="min-w-0">
+                      <p class="text-[13px] font-semibold text-emerald-900 dark:text-emerald-200">Air quality: Good (AQI 42)</p>
+                      <p class="text-[11px] text-emerald-700/80 dark:text-emerald-300/70">Great day for outdoor activity</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- AI Assist chat -->
+              <div class="mt-5 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+                <div class="flex items-center gap-2 border-b border-slate-100 pb-2.5 dark:border-slate-800">
+                  <div class="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 text-white"><i data-lucide="sparkles" class="h-3.5 w-3.5"></i></div>
+                  <div>
+                    <p class="text-[13px] font-bold leading-none dark:text-white">AI Assist</p>
+                    <p class="text-[10px] text-emerald-500">● online</p>
+                  </div>
+                </div>
+                <div id="chatLog" class="scroll-thin mt-3 max-h-40 space-y-2 overflow-y-auto pr-1">
+                  <div class="flex gap-2">
+                    <div class="max-w-[80%] rounded-2xl rounded-tl-sm bg-slate-100 px-3 py-2 text-[12px] text-slate-700 dark:bg-slate-800 dark:text-slate-200">Hi Riley! I can help with permits, report status, or city services. What do you need?</div>
+                  </div>
+                </div>
+                <div class="mt-3 flex items-center gap-2">
+                  <input id="chatInput" type="text" placeholder="Ask the city assistant…" class="w-full rounded-full border border-slate-200 bg-slate-50 px-3.5 py-2 text-[12px] outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:ring-brand-500/30" />
+                  <button id="chatSend" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-600 text-white transition hover:bg-brand-700"><i data-lucide="send-horizontal" class="h-4 w-4"></i></button>
+                </div>
+                <div class="mt-2 flex flex-wrap gap-1.5">
+                  <button class="chip rounded-full bg-brand-50 px-2.5 py-1 text-[11px] font-medium text-brand-700 dark:bg-brand-500/15 dark:text-brand-300">Report status?</button>
+                  <button class="chip rounded-full bg-brand-50 px-2.5 py-1 text-[11px] font-medium text-brand-700 dark:bg-brand-500/15 dark:text-brand-300">Trash schedule</button>
+                  <button class="chip rounded-full bg-brand-50 px-2.5 py-1 text-[11px] font-medium text-brand-700 dark:bg-brand-500/15 dark:text-brand-300">Pay a ticket</button>
+                </div>
+              </div>
+
+              <!-- Report Anomaly form -->
+              <div class="mt-5 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+                <div class="flex items-center gap-2">
+                  <div class="flex h-7 w-7 items-center justify-center rounded-lg bg-rose-100 text-rose-600 dark:bg-rose-500/15 dark:text-rose-400"><i data-lucide="flag" class="h-4 w-4"></i></div>
+                  <h2 class="text-[13px] font-bold dark:text-white">Report an Anomaly</h2>
+                </div>
+
+                <form id="reportForm" class="mt-3 space-y-3">
+                  <div>
+                    <label class="mb-1 block text-[11px] font-semibold text-slate-500 dark:text-slate-400">Category</label>
+                    <select id="repCategory" required class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-[12px] outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:focus:ring-brand-500/30">
+                      <option value="">Select a category…</option>
+                      <option>Pothole / Road hazard</option>
+                      <option>Broken streetlight</option>
+                      <option>Water / Flooding</option>
+                      <option>Illegal dumping</option>
+                      <option>Other infrastructure</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="mb-1 block text-[11px] font-semibold text-slate-500 dark:text-slate-400">Location</label>
+                    <div class="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 dark:border-slate-700 dark:bg-slate-800">
+                      <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-400"></i>
+                      <input id="repLocation" type="text" required value="125 Meridian Ave" class="w-full bg-transparent text-[12px] outline-none dark:text-slate-100" />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="mb-1 block text-[11px] font-semibold text-slate-500 dark:text-slate-400">Description</label>
+                    <textarea id="repDesc" rows="2" placeholder="Describe what you're seeing…" class="w-full resize-none rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-[12px] outline-none focus:border-brand-400 focus:ring-2 focus:ring-brand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:ring-brand-500/30"></textarea>
+                  </div>
+                  <button type="submit" id="reportSubmit" class="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 py-2.5 text-[13px] font-semibold text-white shadow-lg shadow-brand-600/30 transition hover:bg-brand-700 active:scale-[.99]">
+                    <i data-lucide="upload-cloud" class="h-4 w-4"></i> Submit Request
+                  </button>
+                </form>
+
+                <!-- Tracking Stepper -->
+                <div class="mt-5">
+                  <p class="mb-3 text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Request Tracking</p>
+                  <ol class="relative space-y-4 border-l-2 border-slate-200 pl-5 dark:border-slate-700">
+                    <li class="step relative" data-step="0">
+                      <span class="step-dot absolute -left-[26px] flex h-5 w-5 items-center justify-center rounded-full bg-brand-600 text-white ring-4 ring-white dark:ring-slate-900"><i data-lucide="check" class="h-3 w-3"></i></span>
+                      <p class="step-title text-[12px] font-semibold text-slate-800 dark:text-slate-100">Report Logged</p>
+                      <p class="text-[11px] text-slate-400 dark:text-slate-500">Your submission is recorded</p>
+                    </li>
+                    <li class="step relative" data-step="1">
+                      <span class="step-dot absolute -left-[26px] flex h-5 w-5 items-center justify-center rounded-full bg-slate-200 text-slate-400 ring-4 ring-white dark:bg-slate-700 dark:text-slate-500 dark:ring-slate-900"><i data-lucide="cpu" class="h-3 w-3"></i></span>
+                      <p class="step-title text-[12px] font-semibold text-slate-400 dark:text-slate-500">AI Routing Assigned</p>
+                      <p class="text-[11px] text-slate-400 dark:text-slate-500">Triage engine matches a crew</p>
+                    </li>
+                    <li class="step relative" data-step="2">
+                      <span class="step-dot absolute -left-[26px] flex h-5 w-5 items-center justify-center rounded-full bg-slate-200 text-slate-400 ring-4 ring-white dark:bg-slate-700 dark:text-slate-500 dark:ring-slate-900"><i data-lucide="wrench" class="h-3 w-3"></i></span>
+                      <p class="step-title text-[12px] font-semibold text-slate-400 dark:text-slate-500">Crew Dispatched</p>
+                      <p class="text-[11px] text-slate-400 dark:text-slate-500">Field team en route</p>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMMAND DASHBOARD VIEW ===================== -->
+    <section id="commandView" class="hidden">
+      <div class="overflow-hidden rounded-2xl border border-ink-700 bg-ink-900 text-slate-200 shadow-2xl">
+        <!-- command header -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-ink-700 bg-ink-850 px-5 py-3">
+          <div class="flex items-center gap-3">
+            <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-600/20 text-brand-400 ring-1 ring-brand-500/30"><i data-lucide="radar" class="h-5 w-5"></i></div>
+            <div>
+              <p class="text-sm font-bold tracking-tight text-white">City Command Center</p>
+              <p class="font-mono text-[11px] text-slate-500">SECTOR-07 · OPERATIONS LIVE</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="rounded-md bg-ink-800 px-3 py-1.5 font-mono text-[11px] text-emerald-400 ring-1 ring-ink-700"><span class="animate-blink">●</span> FEED ACTIVE</div>
+            <div id="cmdClock" class="rounded-md bg-ink-800 px-3 py-1.5 font-mono text-[11px] text-slate-300 ring-1 ring-ink-700">--:--:--</div>
+          </div>
+        </div>
+
+        <!-- KPI row -->
+        <div class="grid grid-cols-2 gap-px border-b border-ink-700 bg-ink-700 sm:grid-cols-4">
+          <div class="bg-ink-850 p-4">
+            <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500">Active Incidents</p>
+            <p class="mt-1 text-2xl font-bold text-white">37</p>
+            <p class="text-[11px] text-rose-400">▲ 4 in last hour</p>
+          </div>
+          <div class="bg-ink-850 p-4">
+            <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500">Avg Triage Time</p>
+            <p class="mt-1 text-2xl font-bold text-white">1.8<span class="text-base text-slate-400">m</span></p>
+            <p class="text-[11px] text-emerald-400">▼ 22% vs target</p>
+          </div>
+          <div class="bg-ink-850 p-4">
+            <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500">Crews Deployed</p>
+            <p class="mt-1 text-2xl font-bold text-white">14<span class="text-base text-slate-400">/20</span></p>
+            <p class="text-[11px] text-amber-400">70% capacity</p>
+          </div>
+          <div class="bg-ink-850 p-4">
+            <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500">Grid Health</p>
+            <p class="mt-1 text-2xl font-bold text-emerald-400">98.4%</p>
+            <p class="text-[11px] text-slate-500">All systems nominal</p>
+          </div>
+        </div>
+
+        <!-- main grid -->
+        <div class="grid gap-px bg-ink-700 lg:grid-cols-3">
+          <!-- MAP (left, spans 2) -->
+          <div class="bg-ink-850 p-4 lg:col-span-2">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 class="flex items-center gap-2 text-sm font-bold text-white"><i data-lucide="map" class="h-4 w-4 text-brand-400"></i> Real-Time Tracking Map</h3>
+              <div class="flex items-center gap-3 font-mono text-[10px] text-slate-500">
+                <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-rose-500"></span>Critical</span>
+                <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-amber-400"></span>Incident</span>
+                <span class="flex items-center gap-1"><span class="h-2 w-2 rounded-full bg-emerald-400"></span>Stable</span>
+              </div>
+            </div>
+            <div class="grid-bg relative h-[440px] overflow-hidden rounded-xl border border-ink-700 bg-ink-900">
+              <!-- radar sweep -->
+              <div class="pointer-events-none absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2">
+                <div class="absolute inset-0 rounded-full border border-brand-500/10"></div>
+                <div class="absolute inset-8 rounded-full border border-brand-500/10"></div>
+                <div class="absolute inset-16 rounded-full border border-brand-500/10"></div>
+                <div class="absolute inset-0 origin-center animate-sweep rounded-full" style="background: conic-gradient(from 0deg, rgba(59,125,255,.25), transparent 30%);"></div>
+              </div>
+
+              <!-- fake roads -->
+              <svg class="absolute inset-0 h-full w-full opacity-30" preserveAspectRatio="none">
+                <path d="M0,120 L600,160" stroke="#3b7dff" stroke-width="1.5" fill="none"/>
+                <path d="M120,0 L180,440" stroke="#3b7dff" stroke-width="1.5" fill="none"/>
+                <path d="M0,300 L600,260" stroke="#3b7dff" stroke-width="1.5" fill="none"/>
+                <path d="M420,0 L460,440" stroke="#3b7dff" stroke-width="1.5" fill="none"/>
+              </svg>
+
+              <!-- map markers -->
+              <button type="button" class="map-marker absolute left-[22%] top-[28%]" data-id="MX-2210" data-vec="CRITICAL" data-title="Gas leak — Dist. 4" data-loc="412 Birch St" data-eta="3m" data-units="2" data-status="Crew en route">
+                <span class="absolute -left-2 -top-2 h-7 w-7 animate-pulse-ring rounded-full bg-rose-500/40"></span>
+                <span class="relative flex h-3.5 w-3.5 items-center justify-center rounded-full bg-rose-500 ring-2 ring-rose-300/40"></span>
+              </button>
+              <button type="button" class="map-marker absolute left-[64%] top-[58%]" data-id="MX-2208" data-vec="CRITICAL" data-title="Transformer fire — Grid B" data-loc="Grid B substation" data-eta="6m" data-units="1" data-status="Suppression active">
+                <span class="absolute -left-2 -top-2 h-7 w-7 animate-pulse-ring rounded-full bg-rose-500/40"></span>
+                <span class="relative flex h-3.5 w-3.5 rounded-full bg-rose-500 ring-2 ring-rose-300/40"></span>
+              </button>
+              <button type="button" class="map-marker absolute left-[44%] top-[44%]" data-id="MX-2197" data-vec="INCIDENT" data-title="Traffic signal down" data-loc="Meridian & 9th" data-eta="14m" data-units="1" data-status="Assigned"><span class="flex h-3 w-3 rounded-full bg-amber-400 ring-2 ring-amber-300/40"></span></button>
+              <button type="button" class="map-marker absolute left-[78%] top-[24%]" data-id="MX-2193" data-vec="INCIDENT" data-title="Water main pressure drop" data-loc="4th & Oak" data-eta="18m" data-units="2" data-status="Investigating"><span class="flex h-3 w-3 rounded-full bg-amber-400 ring-2 ring-amber-300/40"></span></button>
+              <button type="button" class="map-marker absolute left-[33%] top-[70%]" data-id="MX-2188" data-vec="STABLE" data-title="Park lighting restored" data-loc="Harbor Park" data-eta="—" data-units="0" data-status="Resolved 9:12"><span class="flex h-3 w-3 rounded-full bg-emerald-400 ring-2 ring-emerald-300/40"></span></button>
+              <button type="button" class="map-marker absolute left-[58%] top-[78%]" data-id="MX-2185" data-vec="STABLE" data-title="Sensor calibration" data-loc="Sector 7 hub" data-eta="—" data-units="0" data-status="Nominal"><span class="flex h-3 w-3 rounded-full bg-emerald-400 ring-2 ring-emerald-300/40"></span></button>
+              <button type="button" class="map-marker absolute left-[15%] top-[60%]" data-id="MX-2179" data-vec="STABLE" data-title="Bridge load monitor" data-loc="Riverside Dr" data-eta="—" data-units="0" data-status="Nominal"><span class="flex h-3 w-3 rounded-full bg-emerald-400 ring-2 ring-emerald-300/40"></span></button>
+
+              <!-- crew unit -->
+              <div class="absolute left-[50%] top-[34%] flex items-center gap-1 rounded-md bg-ink-800/90 px-2 py-1 font-mono text-[10px] text-brand-300 ring-1 ring-brand-500/30">
+                <i data-lucide="truck" class="h-3 w-3"></i> UNIT-09
+              </div>
+
+              <!-- coords -->
+              <div class="absolute bottom-3 left-3 font-mono text-[10px] text-slate-600">LAT 41.8781 · LON -87.6298 · ZOOM 14</div>
+
+              <!-- hint -->
+              <div id="mapHint" class="absolute right-3 top-3 flex items-center gap-1.5 rounded-md bg-ink-800/80 px-2.5 py-1 font-mono text-[10px] text-slate-400 ring-1 ring-ink-700"><i data-lucide="mouse-pointer-click" class="h-3 w-3"></i> Click a marker</div>
+
+              <!-- drill-down detail panel -->
+              <div id="markerDetail" class="absolute bottom-3 right-3 hidden w-60 rounded-xl border border-ink-600 bg-ink-800/95 p-3 shadow-2xl ring-1 ring-brand-500/20 backdrop-blur">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span id="mdVec" class="rounded px-1.5 py-0.5 font-mono text-[9px] font-bold">—</span>
+                    <span id="mdId" class="font-mono text-[10px] text-slate-500">—</span>
+                  </div>
+                  <button id="mdClose" aria-label="Close detail" class="flex h-5 w-5 items-center justify-center rounded text-slate-500 hover:bg-ink-700 hover:text-slate-200"><i data-lucide="x" class="h-3.5 w-3.5"></i></button>
+                </div>
+                <p id="mdTitle" class="mt-2 text-[13px] font-bold text-white">—</p>
+                <div class="mt-2 space-y-1.5 font-mono text-[10px] text-slate-400">
+                  <div class="flex items-center gap-1.5"><i data-lucide="map-pin" class="h-3 w-3 text-slate-500"></i><span id="mdLoc">—</span></div>
+                  <div class="flex items-center justify-between">
+                    <span class="flex items-center gap-1.5"><i data-lucide="timer" class="h-3 w-3 text-slate-500"></i>ETA <span id="mdEta" class="text-slate-200">—</span></span>
+                    <span class="flex items-center gap-1.5"><i data-lucide="users" class="h-3 w-3 text-slate-500"></i><span id="mdUnits" class="text-slate-200">—</span> units</span>
+                  </div>
+                  <div class="flex items-center gap-1.5 border-t border-ink-700 pt-1.5"><i data-lucide="circle-dot" class="h-3 w-3 text-slate-500"></i><span id="mdStatus" class="text-slate-200">—</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT column: alerts + triage -->
+          <div class="flex flex-col gap-px bg-ink-700">
+            <!-- Active alerts -->
+            <div class="bg-ink-850 p-4">
+              <h3 class="mb-3 flex items-center gap-2 text-sm font-bold text-white"><i data-lucide="bell-ring" class="h-4 w-4 text-amber-400"></i> Active Alerts</h3>
+              <div class="scroll-thin max-h-44 space-y-2 overflow-y-auto pr-1">
+                <div class="flex items-center gap-3 rounded-lg border-l-2 border-rose-500 bg-rose-500/10 px-3 py-2">
+                  <span class="rounded bg-rose-500/20 px-1.5 py-0.5 font-mono text-[9px] font-bold text-rose-300">CRITICAL</span>
+                  <div class="min-w-0 flex-1"><p class="truncate text-[12px] font-semibold text-white">Gas leak — Dist. 4</p><p class="font-mono text-[10px] text-slate-500">ETA 3m · 2 units</p></div>
+                </div>
+                <div class="flex items-center gap-3 rounded-lg border-l-2 border-rose-500 bg-rose-500/10 px-3 py-2">
+                  <span class="rounded bg-rose-500/20 px-1.5 py-0.5 font-mono text-[9px] font-bold text-rose-300">CRITICAL</span>
+                  <div class="min-w-0 flex-1"><p class="truncate text-[12px] font-semibold text-white">Transformer fire — Grid B</p><p class="font-mono text-[10px] text-slate-500">ETA 6m · 1 unit</p></div>
+                </div>
+                <div class="flex items-center gap-3 rounded-lg border-l-2 border-amber-400 bg-amber-400/10 px-3 py-2">
+                  <span class="rounded bg-amber-400/20 px-1.5 py-0.5 font-mono text-[9px] font-bold text-amber-300">INCIDENT</span>
+                  <div class="min-w-0 flex-1"><p class="truncate text-[12px] font-semibold text-white">Traffic signal down</p><p class="font-mono text-[10px] text-slate-500">Meridian & 9th</p></div>
+                </div>
+                <div class="flex items-center gap-3 rounded-lg border-l-2 border-amber-400 bg-amber-400/10 px-3 py-2">
+                  <span class="rounded bg-amber-400/20 px-1.5 py-0.5 font-mono text-[9px] font-bold text-amber-300">INCIDENT</span>
+                  <div class="min-w-0 flex-1"><p class="truncate text-[12px] font-semibold text-white">Water main pressure drop</p><p class="font-mono text-[10px] text-slate-500">4th & Oak</p></div>
+                </div>
+                <div class="flex items-center gap-3 rounded-lg border-l-2 border-emerald-400 bg-emerald-400/10 px-3 py-2">
+                  <span class="rounded bg-emerald-400/20 px-1.5 py-0.5 font-mono text-[9px] font-bold text-emerald-300">STABLE</span>
+                  <div class="min-w-0 flex-1"><p class="truncate text-[12px] font-semibold text-white">Park lighting restored</p><p class="font-mono text-[10px] text-slate-500">Resolved 9:12</p></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live AI Triage Stream -->
+            <div class="flex-1 bg-ink-850 p-4">
+              <div class="mb-3 flex items-center justify-between">
+                <h3 class="flex items-center gap-2 text-sm font-bold text-white"><i data-lucide="activity" class="h-4 w-4 text-brand-400"></i> Live AI Triage Stream</h3>
+                <span class="font-mono text-[10px] text-emerald-400 animate-blink">▶ streaming</span>
+              </div>
+              <div id="triageStream" class="scroll-thin max-h-56 space-y-2 overflow-y-auto pr-1 font-mono text-[11px]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="mx-auto max-w-7xl px-4 pb-10 pt-2 text-center sm:px-6">
+    <p class="text-[11px] text-slate-400">MeridianOS · Interactive prototype — not connected to live infrastructure</p>
+  </footer>
+
+  <script>
+    // ---------- Lucide init ----------
+    const renderIcons = () => window.lucide && lucide.createIcons();
+    renderIcons();
+
+    // ---------- Role Toggle ----------
+    const toggle = document.getElementById('roleToggle');
+    const knob = document.getElementById('toggleKnob');
+    const citizenView = document.getElementById('citizenView');
+    const commandView = document.getElementById('commandView');
+    const labelCitizen = document.getElementById('labelCitizen');
+    const labelCommand = document.getElementById('labelCommand');
+    let isCommand = false;
+
+    function applyRole() {
+      toggle.setAttribute('aria-checked', String(isCommand));
+      if (isCommand) {
+        toggle.classList.remove('bg-brand-500');
+        toggle.classList.add('bg-slate-800');
+        knob.classList.add('translate-x-5');
+        labelCommand.classList.remove('text-slate-400');
+        labelCommand.classList.add('text-slate-900');
+        labelCitizen.classList.remove('text-brand-600');
+        labelCitizen.classList.add('text-slate-400');
+        citizenView.classList.add('hidden');
+        commandView.classList.remove('hidden');
+        commandView.classList.remove('view-enter'); void commandView.offsetWidth; commandView.classList.add('view-enter');
+        document.body.classList.remove('bg-slate-100');
+        document.body.classList.add('bg-slate-200');
+      } else {
+        toggle.classList.add('bg-brand-500');
+        toggle.classList.remove('bg-slate-800');
+        knob.classList.remove('translate-x-5');
+        labelCitizen.classList.add('text-brand-600');
+        labelCitizen.classList.remove('text-slate-400');
+        labelCommand.classList.add('text-slate-400');
+        labelCommand.classList.remove('text-slate-900');
+        commandView.classList.add('hidden');
+        citizenView.classList.remove('hidden');
+        citizenView.classList.remove('view-enter'); void citizenView.offsetWidth; citizenView.classList.add('view-enter');
+        document.body.classList.add('bg-slate-100');
+        document.body.classList.remove('bg-slate-200');
+      }
+      renderIcons();
+    }
+    toggle.addEventListener('click', () => { isCommand = !isCommand; applyRole(); });
+
+    // ---------- AI Assist chat simulation ----------
+    const chatLog = document.getElementById('chatLog');
+    const chatInput = document.getElementById('chatInput');
+    const chatSend = document.getElementById('chatSend');
+
+    function addMsg(text, who) {
+      const wrap = document.createElement('div');
+      wrap.className = 'flex gap-2 animate-fade-up' + (who === 'user' ? ' justify-end' : '');
+      const bubble = document.createElement('div');
+      bubble.className = who === 'user'
+        ? 'max-w-[80%] rounded-2xl rounded-tr-sm bg-brand-600 px-3 py-2 text-[12px] text-white'
+        : 'max-w-[80%] rounded-2xl rounded-tl-sm bg-slate-100 px-3 py-2 text-[12px] text-slate-700';
+      bubble.textContent = text;
+      wrap.appendChild(bubble);
+      chatLog.appendChild(wrap);
+      chatLog.scrollTop = chatLog.scrollHeight;
+    }
+
+    function aiReply(q) {
+      const lower = q.toLowerCase();
+      let reply = "I've noted that. A city agent and our AI triage system will follow up shortly.";
+      if (lower.includes('status') || lower.includes('report')) reply = 'Your latest report is in "AI Routing Assigned" — a crew match is expected within ~2 minutes.';
+      else if (lower.includes('trash') || lower.includes('garbage')) reply = 'Trash & recycling for Meridian District is collected every Tuesday at 7 AM.';
+      else if (lower.includes('ticket') || lower.includes('pay')) reply = 'You can pay citations securely under Services → Payments. Want me to open it?';
+      else if (lower.includes('water')) reply = 'There is an active water main break near 4th & Oak. Crews are on site until ~2 PM.';
+      const typing = document.createElement('div');
+      typing.className = 'flex gap-2';
+      typing.innerHTML = '<div class="rounded-2xl rounded-tl-sm bg-slate-100 px-3 py-2 text-[12px] text-slate-400">…</div>';
+      chatLog.appendChild(typing);
+      chatLog.scrollTop = chatLog.scrollHeight;
+      setTimeout(() => { typing.remove(); addMsg(reply, 'ai'); }, 750);
+    }
+
+    function sendChat() {
+      const v = chatInput.value.trim();
+      if (!v) return;
+      addMsg(v, 'user');
+      chatInput.value = '';
+      aiReply(v);
+    }
+    chatSend.addEventListener('click', sendChat);
+    chatInput.addEventListener('keydown', e => { if (e.key === 'Enter') sendChat(); });
+    document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { chatInput.value = c.textContent; sendChat(); }));
+
+    // ---------- Report form -> stepper transition ----------
+    const reportForm = document.getElementById('reportForm');
+    const steps = Array.from(document.querySelectorAll('.step'));
+
+    function activateStep(idx) {
+      const step = steps[idx];
+      if (!step) return;
+      const dot = step.querySelector('.step-dot');
+      const title = step.querySelector('.step-title');
+      dot.classList.remove('bg-slate-200', 'text-slate-400');
+      dot.classList.add('bg-brand-600', 'text-white');
+      title.classList.remove('text-slate-400');
+      title.classList.add('text-slate-800');
+      step.classList.add('animate-fade-up');
+    }
+
+    reportForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const cat = document.getElementById('repCategory');
+      if (!cat.value) { cat.focus(); return; }
+
+      const btn = document.getElementById('reportSubmit');
+      btn.innerHTML = '<i data-lucide="loader-2" class="h-4 w-4 animate-spin"></i> Submitting…';
+      renderIcons();
+      btn.disabled = true;
+
+      // Step 1: Report Logged (immediate)
+      activateStep(0);
+
+      // Step 2: AI Routing Assigned (after short delay = the requested transition)
+      setTimeout(() => {
+        activateStep(1);
+        btn.innerHTML = '<i data-lucide="check-circle-2" class="h-4 w-4"></i> Request Submitted';
+        btn.classList.remove('bg-brand-600', 'hover:bg-brand-700');
+        btn.classList.add('bg-emerald-600');
+        renderIcons();
+
+        // Push the new grievance into the command-side triage stream
+        pushTriage(cat.value, document.getElementById('repLocation').value, true);
+      }, 1100);
+
+      // Reset button after a while so it can be reused
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.classList.add('bg-brand-600', 'hover:bg-brand-700');
+        btn.classList.remove('bg-emerald-600');
+        btn.innerHTML = '<i data-lucide="upload-cloud" class="h-4 w-4"></i> Submit Request';
+        renderIcons();
+      }, 4200);
+    });
+
+    // ---------- Live AI Triage Stream ----------
+    const triageStream = document.getElementById('triageStream');
+    const sampleGrievances = [
+      { cat: 'Pothole reported', loc: 'Elm St & 12th', vec: 'INCIDENT', color: 'amber' },
+      { cat: 'Streetlight outage', loc: 'Harbor Blvd', vec: 'STABLE', color: 'emerald' },
+      { cat: 'Flooding alert', loc: 'Riverside Dr', vec: 'CRITICAL', color: 'rose' },
+      { cat: 'Illegal dumping', loc: 'Lot 14B', vec: 'INCIDENT', color: 'amber' },
+      { cat: 'Noise complaint', loc: 'Downtown core', vec: 'STABLE', color: 'emerald' },
+      { cat: 'Power flicker', loc: 'Grid C', vec: 'INCIDENT', color: 'amber' },
+      { cat: 'Fire hazard', loc: 'Warehouse 7', vec: 'CRITICAL', color: 'rose' },
+    ];
+    const colorMap = {
+      rose: 'border-rose-500 text-rose-300 bg-rose-500/10',
+      amber: 'border-amber-400 text-amber-300 bg-amber-400/10',
+      emerald: 'border-emerald-400 text-emerald-300 bg-emerald-400/10',
+    };
+    let triageId = 4827;
+
+    function nowStamp() {
+      const d = new Date();
+      return d.toTimeString().slice(0, 8);
+    }
+
+    function pushTriage(cat, loc, fromCitizen) {
+      triageId++;
+      const vec = fromCitizen ? 'INCIDENT' : null;
+      const item = fromCitizen
+        ? { cat: cat, loc: loc || 'Citizen submitted', vec: 'INCIDENT', color: 'amber' }
+        : sampleGrievances[Math.floor(Math.random() * sampleGrievances.length)];
+      const el = document.createElement('div');
+      el.className = 'animate-fade-up rounded-md border-l-2 px-2.5 py-1.5 ' + colorMap[item.color];
+      el.innerHTML =
+        '<div class="flex items-center justify-between">' +
+          '<span class="font-bold">#' + triageId + (fromCitizen ? ' · NEW' : '') + '</span>' +
+          '<span class="text-slate-500">' + nowStamp() + '</span>' +
+        '</div>' +
+        '<div class="mt-0.5 text-slate-200">' + item.cat + '</div>' +
+        '<div class="flex items-center justify-between text-[10px] text-slate-500">' +
+          '<span>📍 ' + item.loc + '</span>' +
+          '<span class="font-bold">' + item.vec + '</span>' +
+        '</div>';
+      triageStream.prepend(el);
+      // cap entries
+      while (triageStream.children.length > 12) triageStream.removeChild(triageStream.lastChild);
+    }
+
+    // seed + auto-stream
+    for (let i = 0; i < 4; i++) pushTriage();
+    setInterval(pushTriage, 3500);
+
+    // ---------- Citizen app dark mode ----------
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const phoneGreeting = document.getElementById('phoneGreeting');
+    let phoneDark = false;
+
+    function applyPhoneTheme() {
+      root.classList.toggle('dark', phoneDark);
+      themeToggle.innerHTML = phoneDark
+        ? '<i data-lucide="sun" class="h-4 w-4"></i>'
+        : '<i data-lucide="moon" class="h-4 w-4"></i>';
+      if (phoneGreeting) phoneGreeting.textContent = phoneDark ? 'Good evening, Riley' : 'Good morning, Riley';
+      renderIcons();
+    }
+    themeToggle.addEventListener('click', () => { phoneDark = !phoneDark; applyPhoneTheme(); });
+
+    // ---------- Map marker drill-down ----------
+    const markerDetail = document.getElementById('markerDetail');
+    const mapHint = document.getElementById('mapHint');
+    const vecStyles = {
+      CRITICAL: 'bg-rose-500/20 text-rose-300',
+      INCIDENT: 'bg-amber-400/20 text-amber-300',
+      STABLE: 'bg-emerald-400/20 text-emerald-300',
+    };
+    let activeMarker = null;
+
+    function showMarkerDetail(btn) {
+      const d = btn.dataset;
+      document.getElementById('mdId').textContent = d.id;
+      document.getElementById('mdTitle').textContent = d.title;
+      document.getElementById('mdLoc').textContent = d.loc;
+      document.getElementById('mdEta').textContent = d.eta;
+      document.getElementById('mdUnits').textContent = d.units;
+      document.getElementById('mdStatus').textContent = d.status;
+      const vec = document.getElementById('mdVec');
+      vec.textContent = d.vec;
+      vec.className = 'rounded px-1.5 py-0.5 font-mono text-[9px] font-bold ' + (vecStyles[d.vec] || '');
+      markerDetail.classList.remove('hidden');
+      markerDetail.classList.remove('animate-fade-up'); void markerDetail.offsetWidth; markerDetail.classList.add('animate-fade-up');
+      mapHint.classList.add('hidden');
+      if (activeMarker) activeMarker.classList.remove('ring-2', 'ring-white', 'rounded-full');
+      activeMarker = btn;
+      btn.classList.add('ring-2', 'ring-white', 'rounded-full');
+      renderIcons();
+    }
+
+    function hideMarkerDetail() {
+      markerDetail.classList.add('hidden');
+      mapHint.classList.remove('hidden');
+      if (activeMarker) { activeMarker.classList.remove('ring-2', 'ring-white', 'rounded-full'); activeMarker = null; }
+    }
+
+    document.querySelectorAll('.map-marker').forEach(m => {
+      m.style.cursor = 'pointer';
+      m.addEventListener('click', e => { e.stopPropagation(); showMarkerDetail(m); });
+    });
+    document.getElementById('mdClose').addEventListener('click', hideMarkerDetail);
+
+    // ---------- Clocks ----------
+    function tick() {
+      const d = new Date();
+      const hh = String(d.getHours()).padStart(2, '0');
+      const mm = String(d.getMinutes()).padStart(2, '0');
+      const ss = String(d.getSeconds()).padStart(2, '0');
+      const cmd = document.getElementById('cmdClock');
+      const ph = document.getElementById('phoneClock');
+      if (cmd) cmd.textContent = hh + ':' + mm + ':' + ss;
+      if (ph) ph.textContent = hh + ':' + mm;
+    }
+    tick(); setInterval(tick, 1000);
+
+    // initial paint
+    applyRole();
+    renderIcons();
+  </script>
+</body>
+</html>
